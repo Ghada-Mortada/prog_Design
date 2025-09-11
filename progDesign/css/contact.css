@@ -1,0 +1,233 @@
+body {
+    font-family: "Cairo", sans-serif;
+  }
+  html{
+      scroll-behavior: smooth;
+  }
+  /* Navbar */
+  .navbar-light .navbar-nav .nav-link {
+    padding: 30px 10px;
+    font-size: 19px;
+     color:black;
+    outline: none;
+    transition: .5s;
+    font-weight: semibold;
+}
+.navbar-light a  div.logo{
+    width: 80px;
+    height: 80px;
+    flex: 0 0 auto;
+    margin-bottom: 10px;
+}
+img{ 
+    width: 100%;
+    height: 100%;
+}
+.tx{
+ /* font-size: 16px; */
+ margin-top: -70px;
+    margin-left: 80px;
+    color:#0e0f0f;
+    font-weight: bold;
+    
+   }
+
+.sticky-top.navbar-light .navbar-nav .nav-link {
+    padding: 10px 10px;
+    gap: 5px;
+}
+
+.navbar-light .navbar-nav .nav-link:hover,
+.navbar-light .navbar-nav .nav-link.active {
+    color:#738FBD;
+}
+.navbar-light .navbar-nav .nav-link.active{
+    color:#738FBD;
+}
+
+@media (max-width: 991.98px) {
+    .navbar-light .navbar-nav .nav-link,
+    .sticky-top.navbar-light .navbar-nav .nav-link {
+        padding: 10px 0;
+    }
+    .search{
+      margin-right: 800px;
+    }
+}
+
+  /* Header */
+.header {
+    background-image: url(../imgs/contactus.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 70vh;
+    position: relative;
+    max-width: 100%;
+}
+ div .contact{
+    width: 200px;
+    height: 200px;
+    padding-left: 40px;
+    padding-top: 30px;
+    position: absolute;
+  
+}
+@media (max-width: 991.98px) {
+    .header {
+        background-image: url(../imgs/contactus.jpg);
+        background-size: cover;
+        background-repeat: no-repeat;
+        height: 40vh;
+        position: relative;
+        max-width: 100%;
+    }
+     div .contact{
+        width: 150px;
+        height: 150px;
+       margin-left:-30px;
+        position: absolute;
+      
+    }
+}
+/* Header */
+
+/* Contact */
+ 
+div .bt{
+    background-color: #738FBD;
+    outline: none;
+    font-size: 20px;
+    color: #fff;
+    cursor: pointer;
+   padding: 20px;
+   border-radius: 20px;
+   border: none;
+}
+div .bt:hover{
+    background-color: #CC8EB1;
+    font-size: 25px;
+    transition: 1s;
+}
+
+/* Contact */
+
+ /* logout */
+ div .btn{
+    background-color: #5E7190;
+  }
+  /* arrow */
+  .fa-arrow-up {
+    background-color: #CC8EB1;
+    border: none;
+    padding: 10px;
+    outline: none;
+    cursor: pointer;
+    border-radius: 20px;
+    margin-left: 1450px;
+    position: fixed;
+    bottom: 50px;
+    display: none;
+  }
+  @media (max-width: 991.98px) {
+    .fa-arrow-up {
+         background-color: #CC8EB1;
+         border: none;
+         padding: 10px;
+         outline: none;
+         cursor: pointer;
+         border-radius: 20px;
+         margin-left: 800px;
+         position: fixed;
+         bottom: 40px;
+         display: inline;
+     }  
+  } 
+  /* footer */
+  .prog{
+    margin-left: 100px;
+  }
+  .prog .logo{
+    width: 70px;
+    height: 70px;
+    flex: 0 0 auto;
+  }
+  img{ 
+    width: 100%;
+    height: 100%;
+  }
+  .text{
+    margin-top: -55px;
+       margin-left: 70px;
+       font-weight: bold;
+       color: #0e0f0f;
+      }
+  .prog .design .p{
+  color: #738FBD;
+  display: flex;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 18px;
+  font-style: italic;
+  }
+  
+  .prog .design .teams{
+    color: #CC8EB1;
+    font-style: italic;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .logout{
+    margin-bottom: -60px;
+  }
+  .footer{
+    background-color: #F2F1F1;
+    margin-bottom: -65px; 
+    border-top-right-radius: 50px;
+    border-top-left-radius: 50px;
+  }
+  .page{
+    font-weight: bold;
+    color: #0e0f0f;
+  }
+  .page:hover{
+    font-style: italic;
+  }
+  .section-two{
+    margin-left: 190px;
+  }
+  
+  @media (max-width: 991.98px) {
+  .footer{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    justify-content: space-between;
+  }
+  .footer div {
+    margin-bottom: 10px;
+  }
+  .section-one{
+    margin-right: 300px;
+  }
+  .section-two{
+    margin-left: 40px;
+  }
+  .prog{
+    margin-left: 80px;
+  }
+  .prog .design .teams{
+    color: #CC8EB1;
+    font-style: italic;
+    font-size: 18px;
+    display: flex;
+    justify-content: center;
+    top: 30px;
+    margin-top: -10px;
+  }
+  .prog .design .teams .ghada{
+   bottom:10px;
+  }
+  
+  }
